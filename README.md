@@ -91,7 +91,7 @@ git checkout -b nombre-rama       # Crear y cambiar de rama
 git merge nombre-rama             # Fusionar rama actual con otra
 
 # Repositorio remoto (GitHub)
-git remote add origin URL         # Conectar con repositorio remoto
+git remote add origin https://github.com/AQUÍ_VA_TU_USUSRIO/proyectopilas.git         # Conectar con repositorio remoto
 git push -u origin main           # Subir cambios al remoto (primera vez)
 git push                          # Subir cambios (siguientes veces)
 git pull                          # Descargar cambios del remoto
